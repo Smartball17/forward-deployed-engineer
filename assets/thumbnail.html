@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forward Deployed Engineer — Academy thumbnail</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1024px; height: 1024px; }
+  body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main {
+    width: 1024px; height: 1024px; overflow: hidden; position: relative;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 52px; padding: 92px 72px;
+    color: #F8FAFC;
+    background:
+      radial-gradient(circle at 76% 20%, rgba(82, 225, 193, .15), transparent 29%),
+      radial-gradient(circle at 18% 82%, rgba(45, 91, 130, .22), transparent 32%),
+      linear-gradient(145deg, #0B1725 0%, #11253A 55%, #09121D 100%);
+  }
+  main::before {
+    content: ""; position: absolute; inset: 28px; border: 1px solid rgba(226, 242, 248, .13);
+    border-radius: 38px; pointer-events: none;
+  }
+  .mark {
+    width: 204px; height: 204px; display: grid; place-items: center;
+    border: 2px solid rgba(111, 243, 210, .8); border-radius: 46px;
+    background: linear-gradient(145deg, rgba(111,243,210,.18), rgba(111,243,210,.04));
+    box-shadow: 0 0 70px rgba(82,225,193,.10), inset 0 0 30px rgba(82,225,193,.05);
+    color: #72F0D1; font-size: 61px; font-weight: 750; letter-spacing: -4px;
+  }
+  h1 {
+    margin: 0; text-align: center; text-transform: uppercase;
+    font-size: 87px; line-height: 1.08; letter-spacing: -3.6px;
+    font-weight: 680; max-width: 840px;
+  }
+  .accent { width: 112px; height: 6px; border-radius: 99px; background: #72F0D1; opacity: .9; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-label="FDE initials mark">FDE</div>
+  <h1>Forward<br>Deployed<br>Engineer</h1>
+  <div class="accent" aria-hidden="true"></div>
+</main>
+</body>
+</html>
